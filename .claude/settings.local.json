@@ -1,0 +1,9 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(java -version)",
+      "Bash(pip install:*)",
+      "Bash(python src/etl.py)"
+    ]
+  }
+}
